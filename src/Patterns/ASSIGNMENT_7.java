@@ -1,6 +1,6 @@
 package Patterns;
 import java.util.Scanner;
-public class Q8 {
+public class ASSIGNMENT_7 {
     public static void main(String[] args) {
         System.out.print("Enter an Number : ");
         Scanner sc = new Scanner(System.in);
@@ -9,7 +9,7 @@ public class Q8 {
         for(int i = 1 ; i <= num ; i++){
             for(int j = 1 ; j <= num ; j++){
                 if(i>=j)
-                    System.out.print(j);
+                    System.out.print(i);
             }
             System.out.println();
         }
@@ -19,9 +19,8 @@ public class Q8 {
 }
 
 
-
 //        1
-//        12
-//        123
-//        1234
-//        12345
+//        22
+//        333
+//        4444
+//        55555

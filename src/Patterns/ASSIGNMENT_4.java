@@ -1,6 +1,8 @@
 package Patterns;
+
 import java.util.Scanner;
-public class Q1 {
+
+public class ASSIGNMENT_4 {
     public static void main(String[] args) {
         System.out.print("Enter an Number : ");
         Scanner sc = new Scanner(System.in);
@@ -8,7 +10,8 @@ public class Q1 {
         System.out.println("--------------------------------------------");
         for(int i = 0 ; i < num ; i++){
             for(int j = 0 ; j < num ; j++){
-                System.out.print("* ");
+                if(i+j<=num-1)
+                    System.out.print("* ");
             }
             System.out.println();
         }
